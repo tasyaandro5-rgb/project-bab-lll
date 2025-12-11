@@ -1,0 +1,24 @@
+/* Style the body */
+body {
+    font-family: Arial;
+    margin: 0;
+}
+/*header/logo title */
+.header {
+    padding: 255px;
+    text-align: center;
+    background-image:url("image/pemandangan.jpg");
+    color: rgb(8, 8, 8);
+    font-size: 30px;
+    
+}
+/* Page Content*/
+.content {
+    padding:20px;
+    width:50%;
+}
+.header h1 {
+    border:3px solid #161515;
+    padding:5px;
+    width:40%;
+}
